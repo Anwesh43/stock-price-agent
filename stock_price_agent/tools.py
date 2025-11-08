@@ -17,6 +17,7 @@ def fetchAllTrendingStockPrices():
 
 # @observeTool(name="getSymbolForHighestPrice", description="gets highest price among stocks and returns the symbol")
 def getSymbolForHighestPrice(stocks: List[Stock]) -> str:
+    print("Getting symbol for highest price from", len(stocks))
     pair = ""
     maxPrice = -1.0
     for stock in stocks:

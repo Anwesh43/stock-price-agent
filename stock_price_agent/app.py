@@ -24,7 +24,7 @@ def synCall(prompt: str):
 
 async def streamCall(prompt: str):
     async with app.run_stream() as result:
-        async for message in result.stream_output(delta=True):
+        async for message in result.stream_text(delta=True):
             print(message)
 
 asyncio.run(streamCall(prompt=prompt))
